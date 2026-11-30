@@ -159,4 +159,4 @@ The published package runs `dist/server/cli.js` and contains `dist/server`, `dis
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build and test, [SECURITY.md](SECURITY.md) for reporting a vulnerability, [RELEASING.md](RELEASING.md) for versioning, and [CHANGELOG.md](CHANGELOG.md) for what changed.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build and test, [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for how we treat each other, [SECURITY.md](SECURITY.md) for reporting a vulnerability, [RELEASING.md](RELEASING.md) for versioning, and [CHANGELOG.md](CHANGELOG.md) for what changed.
