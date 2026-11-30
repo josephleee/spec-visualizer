@@ -2,6 +2,8 @@
 
 Thanks for helping. This is a small tool with a narrow job: show a spec-driven project (spec-kit, OpenSpec or Kiro), read-only, on the user's own machine.
 
+Everyone taking part in this project follows the [code of conduct](CODE_OF_CONDUCT.md).
+
 ## Set up
 
 Node.js 24 or later for development (the published package runs on Node.js 20 or later).
